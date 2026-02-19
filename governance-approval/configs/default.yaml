@@ -1,0 +1,16 @@
+app:
+  env: development
+  log_level: INFO
+  db_path: data/governance.db
+policy:
+  require_boundary: true
+  allowed_boundaries:
+    - read-only
+    - safe-write
+roles:
+  requester:
+    can_request: true
+    can_approve: false
+  approver:
+    can_request: true
+    can_approve: true
